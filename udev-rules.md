@@ -1,4 +1,4 @@
-###rplidar udev rule:  
+### rplidar udev rule:  
  
 
 <pre> 
