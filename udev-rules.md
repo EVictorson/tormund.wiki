@@ -12,8 +12,8 @@ Device Descriptor:
   bDeviceSubClass         0   
   bDeviceProtocol         0  
   bMaxPacketSize0        64  
-  idVendor           0x10c4 Cygnal Integrated Products, Inc.  
-  idProduct          0xea60 CP210x UART Bridge / myAVR mySmartUSB light  
+**  idVendor           0x10c4 Cygnal Integrated Products, Inc.  **
+  **idProduct          0xea60 CP210x UART Bridge / myAVR mySmartUSB light  **
   bcdDevice            1.00  
   iManufacturer           1 Silicon Labs
   iProduct                2 CP2102 USB to UART Bridge Controller
