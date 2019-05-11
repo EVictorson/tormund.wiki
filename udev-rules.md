@@ -11,9 +11,11 @@ Device Descriptor:
   bDeviceClass            0 (Defined at Interface level)  
   bDeviceSubClass         0   
   bDeviceProtocol         0  
-  bMaxPacketSize0        64  
+  bMaxPacketSize0        64
+</pre>  
 **  idVendor           0x10c4 Cygnal Integrated Products, Inc.  **
   **idProduct          0xea60 CP210x UART Bridge / myAVR mySmartUSB light  **
+<pre>
   bcdDevice            1.00  
   iManufacturer           1 Silicon Labs
   iProduct                2 CP2102 USB to UART Bridge Controller
