@@ -79,3 +79,7 @@ Device Descriptor:
 Device Status:     0x0000
   (Bus Powered)`
 </pre>
+
+So, let's make a udev rule with:
+  idVendor           0x10c4 Cygnal Integrated Products, Inc.
+  idProduct          0xea60 CP210x UART Bridge / myAVR mySmartUSB light
