@@ -29,4 +29,6 @@ cp cp210x.ko /lib/modules/`uname -r`/kernel/drivers/usb/serial
 insmod /lib/modules/`uname -r`/kernel/drivers/usb/serial/usbserial.ko  
 insmod cp210x.ko  
   
-Now it's appearing as a /dev/ttyUSB device...  
+Now it's FINALLY appearing as a /dev/ttyUSB device...
+  
+With udev rule as shown in the comms directory the device remaps to /dev/rplidar and is able to communicate just fine.  Success!  
