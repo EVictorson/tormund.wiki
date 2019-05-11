@@ -1,5 +1,7 @@
-rplidar udev rule:  
-  
+###rplidar udev rule:  
+ 
+
+<pre> 
 output of lsusb -v:  
 Bus 001 Device 033: ID 10c4:ea60 Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light  
 Device Descriptor:  
@@ -74,3 +76,4 @@ Device Descriptor:
         bInterval               0
 Device Status:     0x0000
   (Bus Powered)`
+</pre>
