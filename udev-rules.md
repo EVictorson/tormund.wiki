@@ -93,3 +93,6 @@ To ensure that you can communicate with the arduino via serial (or other devices
 surprise, surprise, ttyacm devices cannot be accessed on stock l4t28.1, so we need to fuck around to add it in...  See here: https://www.jetsonhacks.com/2017/11/19/install-ttyacm-module-nvidia-jetson-tx-development-kits/  
   
 Looks like the above also includes the cp210x and ch341 modules.  
+  
+  
+Ultimately just made new kernel with ACM, ch341, and serial as part of the kernel.  
