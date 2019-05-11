@@ -1,18 +1,18 @@
-### rplidar udev rule:  
+rplidar udev rule:  
   
-`output of lsusb -v:  
+output of lsusb -v:  
 Bus 001 Device 033: ID 10c4:ea60 Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light  
-Device Descriptor:
+Device Descriptor:  
   bLength                18  
   bDescriptorType         1  
   bcdUSB               1.10  
-  bDeviceClass            0 (Defined at Interface level)
-  bDeviceSubClass         0 
-  bDeviceProtocol         0 
-  bMaxPacketSize0        64
-  idVendor           0x10c4 Cygnal Integrated Products, Inc.
-  idProduct          0xea60 CP210x UART Bridge / myAVR mySmartUSB light
-  bcdDevice            1.00
+  bDeviceClass            0 (Defined at Interface level)  
+  bDeviceSubClass         0   
+  bDeviceProtocol         0  
+  bMaxPacketSize0        64  
+  idVendor           0x10c4 Cygnal Integrated Products, Inc.  
+  idProduct          0xea60 CP210x UART Bridge / myAVR mySmartUSB light  
+  bcdDevice            1.00  
   iManufacturer           1 Silicon Labs
   iProduct                2 CP2102 USB to UART Bridge Controller
   iSerial                 3 0001
